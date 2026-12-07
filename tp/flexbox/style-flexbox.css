@@ -1,0 +1,51 @@
+/* Global */
+body {
+  background: #062B16;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Les cartes */
+.galerie {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2vw;
+  justify-content: center;
+}
+
+.carte {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  width: 300px;
+}
+
+.contenu {
+  padding: 1rem;
+}
+
+.carte img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+/* carte dorée */
+.doree {
+  background-color: #dcb253;
+}
+
+/* texte */
+.surtitre {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+}
+
+.carte h2 {
+  font-size: 1.2rem;
+}
+
+.description {
+  font-size: 0.8rem;
+}

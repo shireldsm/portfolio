@@ -1,0 +1,7 @@
+input:user-invalid {
+  border: 2px solid #c0392b;
+  background-color: #fdecea;
+}
+input:user-valid {
+  border: 2px solid #27ae60;
+}

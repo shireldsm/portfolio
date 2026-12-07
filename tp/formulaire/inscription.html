@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire</title>
+    <link rel="stylesheet" href="validation.css">
+</head>
+<body>
+    <form action="https://httpbin.org/get" method="POST">
+        <fieldset>
+            <legend>Identité</legend>
+            <div>
+                <label for="lastname">Nom *</label>
+                <input type="text" id="lastname" name="lastname" placeholder="Jean" pattern="[a-zA-Z/É/é/È/è/-/¨/^/ù/Ù/']{2,40}" title="Entrez un nom entre 2 et 40 caractères" requiered>
+            </div>
+
+            <div>
+                <label for="firstname">Prénom *</label>
+                <input type="text" id="firstname" name="firstname" placeholder="Dupont" pattern="[a-zA-Z/É/é/È/è/-/¨/^/ù/Ù/']{2,40}" title="Entrez un nom entre 2 et 40 caractères" required>
+            </div>
+        
+            <div>
+                <label for="email">Adresse-mail *</label>
+                <input type="text" id="email" name="email" placeholder="exemple@exemple.fr" required>
+            </div>
+
+            <div>
+                <label for="phone">Téléphone</label>
+                <input type="tel" id="phone" name="phone" pattern="0[0-9]{9}" title="Entrez un numéro de 10 caractères, n'utilisez que des chiffre entre 0 et 9">
+            </div>
+
+            <div>
+                <label for="birthdate">Date de naissance</label>
+                <input type="date" id="birthdate" name="birthdate" min="2011">
+            </div>
+            <div>
+                <label for="postcode">Code postal *</label>
+                <input type="text" id="postcode" name="postcode" pattern="[0-9]{5}" title="Entrez 5 chiffres" requiered>
+            </div>
+            <div>
+                <label for="pseudo">Pseudo *</label>
+                <input type="text" id="pseudo" name="pseudo" pattern="[a-z0-9]{3,15}" title="N'utilisez que des lettres minuscule et des chiffres. Votre pseudo doit faire entre 3 et 15 caractères." requiered>
+            </div>
+        </fieldset>
+        
+        <fieldset>
+            <legend>Préférences</legend>
+            <div>  
+                <input type="radio" name="level" id="beginner" value="beginner" checked>
+                <label for="beginner">Débutant</label>
+                <input type="radio" name="level" id="medium" value="medium">
+                <label for="medium">Intermédiaire</label>       
+                <input type="radio" name="level" id="advanced" value="advanced">
+                <label for="advanced">Avancé</label>    
+            </div>
+            <div>
+                <input type="checkbox" name="interest" id="sensors" value="capteurs">
+                <label for="sensors">Capteurs</label>
+                <input type="checkbox" name="interest" id="robotic" value="robotique">
+                <label for="robotic">Robotique</label>
+                <input type="checkbox" name="interest" id="homeAutomation" value="domotique">
+                <label for="homeAutomation">Domotique</label>
+                <input type="checkbox" name="interest" id="network" value="reseau">
+                <label for="network">Réseau</label>
+            </div>
+            <div>
+                <label for="time">Créneau souhaité</label>
+                <select name="time" id="time">
+                    <option value="pas de créneau">Aucune valeur</option>
+                    <option value="mardi soir">Mardi soir</option> (ou en valeur créneau1, créneau2, créneau3)
+                    <option value="mercredi après midi">Mercredi après-midi</option>
+                    <option value="jeudi midi">Jeudi midi</option>
+                </select>
+            </div>
+        </fieldset>
+        <fieldset>
+            <legend>Votre projet</legend>
+            <div>
+                <label for="description">Description</label>
+                <textarea name="description" rows="5" cols="80" minlength="20" placeholder="ici pour écrire"></textarea>
+            </div>
+            <div>
+                <label for="photo">Photo facultative de montage</label>
+                <input type="img" name="photo" accept="image/*" multiple>
+            </div>
+            <div>
+                <label for="cgu">J'accepte le règlement du club</label>
+                <input type="checkbox" name="cgu" required>
+
+            </div>
+        </fieldset>
+        <button type="submit">Envoyer</button>
+        <button type="reset">Effacer</button>
+        <p>* champs obligatoire</p>
+    </form>
+</body>
