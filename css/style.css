@@ -25,8 +25,6 @@ body {
     
 }
 
-
-
 /********* PAGE RÉALISATION ************/
 .galerie {
   display: flex;
@@ -65,3 +63,11 @@ body {
   display: block;
   margin: 0 auto;
 }
+
+
+/********* PAGE CV ************/
+table, table th, table td {
+  border: 2px solid;
+  border-collapse: collapse;
+}
+ 
