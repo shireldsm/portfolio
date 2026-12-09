@@ -71,3 +71,12 @@ table, table th, table td {
   border-collapse: collapse;
 }
  
+
+
+/********* PAGE Contact ************/
+input,
+select,
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+}

@@ -21,7 +21,45 @@
     </header>
 
     <main>
-        <h1></h1>
+        <h1>Contact</h1>
+        <p>N'hésitez pas à me contacter</p>
+        <form>
+            <fieldset>
+                <div>
+                    <label for="lastname">Nom Prénom *</label>
+                    <input type="text" id="lastname" name="lastname" placeholder="Dupont Jean" pattern="[a-zA-Z/É/é/È/è/-/¨/^/ù/Ù/ /']{2,40}" title="Entrez un nom entre 2 et 40 caractères" required>
+                </div>
+            
+                <div>
+                    <label for="email">Adresse-mail *</label>
+                    <input type="email" id="email" name="email" placeholder="exemple@exemple.fr" required>
+                </div>
+
+                <div>
+                    <label for="objet">Objet *</label>
+                    <select name="objet" id="objet" required>
+                        <option value="">Choisir un objet</option>
+                        <option value="Projet de site web">Projet de site web</option>
+                        <option value="Montage vidéo">Montage vidéo</option>
+                        <option value="Question sur mes réalisations">Question sur mes réalisations</option>
+                        <option value="Autre">Autre</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="message">Message</label>
+                    <textarea name="message" id="message" placeholder="ici pour écrire"></textarea>
+                </div>
+
+                <div>
+                    <input type="checkbox" id="cgu" name="cgu" required>
+                    <label for="cgu">* Je consens à l'utilisation de ces données </label>
+                </div>
+            </fieldset>
+            <button type="submit">Envoyer</button>
+            <button type="reset">Effacer</button>
+        </form>
+        <p>* champs obligatoire</p>
     </main>
     
     <footer>
