@@ -2,6 +2,14 @@
 
 @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
 
+body {
+    background-color:#0d1224;
+    color: white;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 14px;
+    margin: 20px;
+}
+
 header{
   border-bottom:1px solid rgba(255, 46, 136, 0.35);
 }
@@ -10,14 +18,6 @@ footer {
   border-top:1px solid rgba(255, 46, 136, 0.35);
   padding:20px 0;
   margin-top: 50px;
-}
-
-body {
-    background-color:#0d1224;
-    color: white;
-    font-family: "JetBrains Mono", monospace;
-    font-size: 14px;
-    margin: 20px;
 }
 
 .prompt {
@@ -48,7 +48,7 @@ a{
 
 a:focus {
   color:#d81b6f;
-  outline: 1px solid #9AA3B8;
+  outline: 1px solid #d81b6f;
 }
 
 h2{
@@ -90,7 +90,6 @@ h2{
 .card {
   background-color: #161C30;
   border-top: 2px solid #ff2e88;
-  overflow: hidden;
   width: 100%;
 }
 
@@ -112,7 +111,6 @@ h2{
 .tuto {
   width: 100%;
   max-width: 800px;
-  height: auto;
   aspect-ratio: 16 / 9;
   display: block;
   margin: 40px auto;
@@ -124,11 +122,12 @@ h2{
 table, table th, table td {
   border-bottom: 1px solid #a9afc4;
   border-collapse: collapse;
-  padding: 8px 12px;
+  padding: 8px;
 }
 
 thead th{
   border-bottom: 1px solid #ff2e88;
+  color: #ff2e88;
 }
 .date {
   font-size: 12px;
@@ -139,9 +138,6 @@ thead th{
 .information {
   font-size: 14px;
   color:#a9afc4;
-}
-thead {
-  color: #ff2e88;
 }
  
 .bloc {
@@ -162,19 +158,28 @@ thead {
 input,
 select,
 textarea {
+  background-color: #161C30;
   width: 100%;
+  color: white;
+  font-family: inherit;
+  border:none;
+  padding: 8px;
   box-sizing: border-box;
-  
 }
 
 fieldset {
   border: none;
   padding: 0;
+  
+}
+::placeholder, select:invalid, option {
+  color: #a9afc4;
 }
 
 fieldset div { 
   margin-bottom: 20px; 
 }
+
 button {
   background-color: #ff2e88;
   color: #0d1224;
@@ -204,11 +209,6 @@ button:hover, button:focus {
   main {
     max-width: 950px;
     margin: 40px auto;
-  }
-
-  footer {
-    max-width: 950px;
-    margin: 30px auto;
   }
 
   header{
