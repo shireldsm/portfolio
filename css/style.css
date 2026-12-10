@@ -2,42 +2,96 @@
 
 @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
 
+header{
+  border-bottom:1px solid rgba(255, 46, 136, 0.35);
+}
+
+footer {
+  border-top:1px solid rgba(255, 46, 136, 0.35);
+  padding:20px 0;
+  margin-top: 50px;
+}
+
 body {
     background-color:#0d1224;
     color: white;
     font-family: "JetBrains Mono", monospace;
-    font-optical-sizing: auto;
-    font-weight: weight;
-    font-style: normal;
+    font-size: 14px;
     margin: 20px;
 }
 
- a{
-    color: white;
-    text-decoration: none;
- }
-
- a:hover{
-    color:#9AA3B8;
- }
-
-@media screen and (orientation:landscape) {           /* Format paysage */
-    
+.prompt {
+  margin:30px 0px -10px 0px;
 }
 
+img {
+  max-width: 100%;
+}
+
+span {
+  color: #ff2e88;
+  text-shadow:0 0 20px #ff2e88;
+}
+
+ul {
+  list-style: none;
+}
+
+a{
+  color: white;
+  text-decoration: none;
+}
+
+ a:hover {
+    color:#d81b6f;
+ }
+
+a:focus {
+  color:#d81b6f;
+  outline: 1px solid #9AA3B8;
+}
+
+h2{
+  font-size: 17px;
+}
+
+/********* PAGE Accueil ************/
+.boite {
+  border: 1px solid rgba(255, 46, 136, 0.35);
+  padding: 0px 20px 0px 20px;
+  margin: 20px 0px 20px 0px;
+}
+
+.titre{
+  display: flow-root;
+}
+
+.titre img{
+  width:150px;
+  margin: 0px 40px 0px 20px;
+  float: right;
+} 
+
+.texte h1 {
+  margin-bottom: 20px;
+}
 /********* PAGE RÉALISATION ************/
+.lien-tp {
+  color: #ff2e88;
+}
+
 .galerie {
   display: flex;
   flex-wrap: wrap;
-  gap: 2vw;
+  gap:20px;
   justify-content: center;
 }
 
 .card {
   background-color: #161C30;
-  border-radius: 12px;
+  border-top: 2px solid #ff2e88;
   overflow: hidden;
-  width: 300px;
+  width: 100%;
 }
 
 .card img {
@@ -48,7 +102,7 @@ body {
 }
 
 .contenu{
-
+  padding: 14px;
 }
 
 .description {
@@ -61,16 +115,47 @@ body {
   height: auto;
   aspect-ratio: 16 / 9;
   display: block;
-  margin: 0 auto;
+  margin: 40px auto;
+  border: 0.5px solid #ff2e88;
 }
 
 
 /********* PAGE CV ************/
 table, table th, table td {
-  border: 2px solid;
+  border-bottom: 1px solid #a9afc4;
   border-collapse: collapse;
+  padding: 8px 12px;
+}
+
+thead th{
+  border-bottom: 1px solid #ff2e88;
+}
+.date {
+  font-size: 12px;
+  color: #ff2e88;
+  text-shadow:0 0 30px #ff2e88;
+}
+
+.information {
+  font-size: 14px;
+  color:#a9afc4;
+}
+thead {
+  color: #ff2e88;
 }
  
+.bloc {
+  margin-bottom: 20px;
+}
+
+.blocs {
+  margin-top: 45px;
+}
+
+.bloc p, .bloc h3{
+  margin:0;
+}
+
 
 
 /********* PAGE Contact ************/
@@ -79,4 +164,81 @@ select,
 textarea {
   width: 100%;
   box-sizing: border-box;
+  
+}
+
+fieldset {
+  border: none;
+  padding: 0;
+}
+
+fieldset div { 
+  margin-bottom: 20px; 
+}
+button {
+  background-color: #ff2e88;
+  color: #0d1224;
+  border: 1px solid #ff2e88;
+  padding: 10px 24px;
+  font-family: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover, button:focus {
+  background-color: #d81b6f;
+  border-color: #d81b6f;
+}
+#cgu{
+  width: auto;
+}
+/********* MEDIA QUERY : ORDI (plus de 768px) ************/
+@media screen and (min-width:768px) {           /* Format paysage et ordi */
+  /* Général */
+  nav > ul {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+  }
+
+  main {
+    max-width: 950px;
+    margin: 40px auto;
+  }
+
+  footer {
+    max-width: 950px;
+    margin: 30px auto;
+  }
+
+  header{
+    display:flex;
+    justify-content:space-between;
+    align-items: center;
+  }
+
+  /* PAGE Accueil */
+  .titre img{
+  width:250px;
+  margin-top: 50px;
+  margin-right: 150px;
+} 
+
+  .list {
+    display: flex;
+    gap: 24px;
+  }
+
+  .boite {
+    flex: 1;
+  }
+
+  .texte h1 {
+  margin-bottom: 80px;
+  }
+
+  /* PAGE realisation */
+  .card{ 
+    width: 300px;
+  }
 }

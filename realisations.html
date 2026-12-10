@@ -9,32 +9,34 @@
 </head>
 <body>
     <header>
-        <p>Shirel Desmelliers</p>
+        <p>@portfolio:~ <span>shireldesmelliers</span>$</p>
         <nav>
             <ul>
-                <li><a href="index.html">Accueil</a></li>
-                <li><a href="realisations.html">Réalisations</a></li>
-                <li><a href="cv.html">CV</a></li>
-                <li><a href="contact.html">Contact</a></li>
+                <li><a href="index.html">[ Accueil ]</a></li>
+                <li><a href="realisations.html">[ Réalisations ]</a></li>
+                <li><a href="cv.html">[ CV ]</a></li>
+                <li><a href="contact.html">[ Contact ]</a></li>
             </ul>
 
         </nav>
     </header>
 
     <main>
-        <h1></h1>
-        <h3>Mes travaux pratiques</h3>
+        <p class="prompt"><span>></span> ls ./tp</p>
+        <h1>Mes <span>réalisations</span></h1>
         <div class="galerie">
             <article class="card">
                 <img src="img/tp_formulaire.png" alt="image du tp sur les formulaires">
                 <div class="contenu">
-                    <h4>Formulaires</h4>
+                    <h2>Formulaires</h2>
                     <p class="description">
                         Création d'une page d'inscription avec un formulaire HTML accessible 
                         (groupes de champs, labels, types de saisie variés), puis renforcement 
                         de la validation, affichage des erreurs en CSS, test de son contournement 
                         avec les outils de développement et comparaison des méthodes GET et POST.
-                        <a href="tp/formulaire/inscription.html">Voir le TP</a>
+                    </p>
+                    <p>
+                        <a class="lien-tp" href="tp/formulaire/inscription.html">> ouvrir_le_tp</a>
                     </p>
                 </div>
             </article>
@@ -42,38 +44,42 @@
             <article class="card">
                 <img src="img/tp_flexbox.png" alt="image du tp sur les flexbox">
                 <div class="contenu">
-                    <h4>Flexbox</h4>
+                    <h2>Flexbox</h2>
                     <p class="description">
                         Création d'une galerie de 9 cartes minimum (image, surtitre, titre, texte) 
                         avec Flexbox, adaptée à toutes les tailles d'écran, avec des cartes à fond 
                         spécial ciblées par une classe.
-                        <a href="tp/flexbox/tp_flexbox.html">Voir le TP</a>
+                    </p>
+                    <p>
+                        <a class="lien-tp" href="tp/flexbox/tp_flexbox.html">> ouvrir_le_tp</a>
                     </p>
                 </div>
             </article>
 
             <article class="card">
-                <img src="img/tp_media-queries.png" alt="image du tp sur les média-quéries">
+                <img src="img/tp_media-queries.png" alt="image du tp sur les media queries">
                 <div class="contenu">
-                    <h4>Média-Queries</h4>
+                    <h2>Media queries</h2>
                     <p class="description">
                         Création d'une page responsive en Mobile First avec une image de fond selon 
                         l'orientation de l'écran, deux articles empilés ou côte à côte selon la 
                         largeur, et un footer dont la liste s'adapte à la taille de l'écran.
-                        <a href="tp/media-queries/tp_media-queries.html">Voir le TP</a>
+                    </p>
+                    <p>
+                        <a class="lien-tp" href="tp/media-queries/tp_media-queries.html">> ouvrir_le_tp</a>
                     </p>
                 </div>
             </article>
         </div>
 
-        <h3>Vidéo tech réalisé</h3>
+        <p class="prompt"><span>></span> play tech_tutorial.mp4</p>
         <div>
             <video class="tuto" controls  poster="img/miniature_tuto.webp">
             <source src="img/installation_python.mp4" type="video/mp4">
             </video>
             <p class="description">
-                Vidéo explicative pour linstallation de Python sur ordinateur pour les 
-                systèmes d'exploitation Windows et MacOs.
+                Vidéo explicative pour l'installation de Python sur ordinateur pour les 
+                systèmes d'exploitation Windows et macOS.
             </p>
         </div>
     </main>
