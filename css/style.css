@@ -1,13 +1,14 @@
 /********* Générale ************/
 
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
 
 body {
     background-color:#0d1224;
     color: white;
-    font-family: "JetBrains Mono", monospace;
-    font-size: 14px;
+    font-family: "Share Tech Mono", monospace;
+    font-size: 13px;
     margin: 20px;
+    font-weight: normal;
 }
 
 header{
@@ -20,8 +21,23 @@ footer {
   margin-top: 50px;
 }
 
+.curseur {
+    display: inline-block;
+    width: 9px;
+    height: 16px;
+    background-color: #ff2e88;
+    margin-left: 3px;
+    vertical-align: -3px;
+    box-shadow: 0 0 8px #ff2e88;
+}
+
 .prompt {
   margin:30px 0px -10px 0px;
+  color: #a9afc4;
+}
+
+.prompt em {
+    margin-left: 20px;
 }
 
 img {
@@ -52,6 +68,14 @@ a:focus {
 }
 
 h2{
+  font-size: 19px;
+}
+
+h1{
+  font-size: 21px;
+}
+
+h3{
   font-size: 17px;
 }
 
@@ -60,6 +84,21 @@ h2{
   border: 1px solid rgba(255, 46, 136, 0.35);
   padding: 0px 20px 0px 20px;
   margin: 20px 0px 20px 0px;
+}
+
+.boite h2{
+  font-size: 13px;
+  background-color: rgba(255, 46, 136, 0.09);
+  border-bottom: 1px solid rgba(255, 46, 136, 0.35);
+  padding: 7px 12px;
+   margin: 0 -20px;
+   color: #ff2e88;
+   
+}
+
+.icone{
+  float:right;
+  color: #a9afc4;
 }
 
 .titre{
@@ -73,7 +112,7 @@ h2{
 } 
 
 .texte h1 {
-  margin-bottom: 20px;
+  margin-bottom: 30px;
 }
 /********* PAGE RÉALISATION ************/
 .lien-tp {
@@ -106,6 +145,7 @@ h2{
 
 .description {
   font-size: 0.8rem;
+  color: #a9afc4;
 }
 
 .tuto {
@@ -114,7 +154,7 @@ h2{
   aspect-ratio: 16 / 9;
   display: block;
   margin: 40px auto;
-  border: 0.5px solid #ff2e88;
+  border: 1px solid #ff2e88;
 }
 
 
@@ -145,7 +185,7 @@ thead th{
 }
 
 .blocs {
-  margin-top: 45px;
+  margin-top: 75px;
 }
 
 .bloc p, .bloc h3{
@@ -161,7 +201,7 @@ textarea {
   background-color: #161C30;
   width: 100%;
   color: white;
-  font-family: inherit;
+  font: inherit;
   border:none;
   padding: 8px;
   box-sizing: border-box;
@@ -172,7 +212,7 @@ fieldset {
   padding: 0;
   
 }
-::placeholder, select:invalid, option {
+::placeholder, select:invalid {
   color: #a9afc4;
 }
 
@@ -185,7 +225,7 @@ button {
   color: #0d1224;
   border: 1px solid #ff2e88;
   padding: 10px 24px;
-  font-family: inherit;
+  font: inherit;
   font-weight: bold;
   cursor: pointer;
 }
@@ -197,9 +237,20 @@ button:hover, button:focus {
 #cgu{
   width: auto;
 }
+
+.info {
+  color: #a9afc4;
+}
 /********* MEDIA QUERY : ORDI (plus de 768px) ************/
 @media screen and (min-width:768px) {           /* Format paysage et ordi */
   /* Général */
+  body{
+    font-size: 18px;
+  }
+
+  h1{
+    font-size: 40px;
+  }
   nav > ul {
     display: flex;
     gap: 16px;
@@ -234,11 +285,14 @@ button:hover, button:focus {
   }
 
   .texte h1 {
-  margin-bottom: 80px;
+  margin-bottom: 50px;
   }
 
   /* PAGE realisation */
-  .card{ 
+  .card{
     width: 300px;
   }
+
+  /* PAGE CV */
+  
 }

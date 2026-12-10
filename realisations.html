@@ -9,7 +9,7 @@
 </head>
 <body>
     <header>
-        <p>@portfolio:~ <span>shireldesmelliers</span>$</p>
+        <p><span>shireldesmelliers</span>@portfolio:~/realisations$<span class="curseur"></span></p>
         <nav>
             <ul>
                 <li><a href="index.html">[ Accueil ]</a></li>
@@ -22,7 +22,7 @@
     </header>
 
     <main>
-        <p class="prompt"><span>></span> ls ./tp</p>
+        <p class="prompt"><span>></span> ls -l ./tp     <em># 4 fichiers trouvés</em></p>
         <h1>Mes <span>réalisations</span></h1>
         <div class="galerie">
             <article class="card">
@@ -75,12 +75,16 @@
         <p class="prompt"><span>></span> play tech_tutorial.mp4</p>
         <div>
             <video class="tuto" controls  poster="img/miniature_tuto.webp">
-            <source src="img/installation_python.mp4" type="video/mp4">
+                <source src="img/installation_python.mp4" type="video/mp4">
             </video>
-            <p class="description">
-                Vidéo explicative pour l'installation de Python sur ordinateur pour les 
-                systèmes d'exploitation Windows et macOS.
-            </p>
+            <div class="boite">
+                <h2>video.python</h2>
+                <ul>
+                    <li><span>sujet</span>: installer python</li>
+                    <li><span>système</span>: macOs & windows</li>
+                    <li><span>format</span>: mp4</li>
+                </ul>
+            </div>
         </div>
     </main>
     
