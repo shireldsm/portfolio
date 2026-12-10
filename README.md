@@ -23,6 +23,21 @@ Il présente mon parcours, mon CV, les travaux pratiques réalisés en cours (fo
 | Flexbox | [tp/flexbox/tp_flexbox.html](tp/flexbox/tp_flexbox.html) | Galerie de cartes responsive réalisée avec Flexbox |
 | Media Queries | [tp/media-queries/tp_media-queries.html](tp/media-queries/tp_media-queries.html) | Page responsive en Mobile First adaptée à la taille et à l'orientation de l'écran |
 
+## Design et inspiration
+
+Le site s'inspire de l'univers **terminal / cyberpunk** : un fond bleu nuit, des accents rose néon et des clins d'œil à la ligne de commande (`> whoami`, `> cat cv.txt`, `./contact.sh`…).
+
+- **Couleurs :** bleu nuit `#0d1224`, rose néon `#ff2e88`, blanc et gris clair `#a9afc4`
+- **Police :** JetBrains Mono (Google Fonts)
+- **Effet néon :** `text-shadow` sur les éléments en rose, fines bordures roses entre les sections
+- **Responsive :** conçu en Mobile First, avec une media query à partir de 768 px (menu horizontal, contenu centré, cartes en plusieurs colonnes)
+
+## Technologies
+
+- HTML5
+- CSS3 (Flexbox, media queries)
+- Git et GitHub Pages pour l'hébergement
+
 ## Arborescence
 
 ```
