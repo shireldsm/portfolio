@@ -11,35 +11,6 @@ body {
     font-weight: normal;
 }
 
-header{
-  border-bottom:1px solid rgba(255, 46, 136, 0.35);
-}
-
-footer {
-  border-top:1px solid rgba(255, 46, 136, 0.35);
-  padding:20px 0;
-  margin-top: 50px;
-}
-
-.curseur {
-    display: inline-block;
-    width: 9px;
-    height: 16px;
-    background-color: #ff2e88;
-    margin-left: 3px;
-    vertical-align: -3px;
-    box-shadow: 0 0 8px #ff2e88;
-}
-
-.prompt {
-  margin:30px 0px -10px 0px;
-  color: #a9afc4;
-}
-
-.prompt em {
-    margin-left: 20px;
-}
-
 img {
   max-width: 100%;
 }
@@ -67,19 +38,62 @@ a:focus {
   outline: 1px solid #d81b6f;
 }
 
-h2{
-  font-size: 19px;
-}
-
 h1{
   font-size: 21px;
+}
+
+h2{
+  font-size: 19px;
 }
 
 h3{
   font-size: 17px;
 }
 
+header{
+  border-bottom:1px solid rgba(255, 46, 136, 0.35);
+}
+
+.curseur {
+    display: inline-block;
+    width: 9px;
+    height: 16px;
+    background-color: #ff2e88;
+    margin-left: 3px;
+    vertical-align: -3px;
+    box-shadow: 0 0 8px #ff2e88;
+}
+
+.prompt {
+  margin:30px 0px -10px 0px;
+  color: #a9afc4;
+}
+
+.prompt em {
+    margin-left: 20px;
+}
+
+footer {
+  border-top:1px solid rgba(255, 46, 136, 0.35);
+  padding:20px 0;
+  margin-top: 50px;
+}
+
 /********* PAGE Accueil ************/
+.titre{
+  display: flow-root;
+}
+
+.titre img{
+  width:150px;
+  margin: 0px 40px 0px 20px;
+  float: right;
+}
+
+.texte h1 {
+  margin-bottom: 30px;
+}
+
 .boite {
   border: 1px solid rgba(255, 46, 136, 0.35);
   padding: 0px 20px 0px 20px;
@@ -93,7 +107,7 @@ h3{
   padding: 7px 12px;
    margin: 0 -20px;
    color: #ff2e88;
-   
+
 }
 
 .icone{
@@ -101,24 +115,7 @@ h3{
   color: #a9afc4;
 }
 
-.titre{
-  display: flow-root;
-}
-
-.titre img{
-  width:150px;
-  margin: 0px 40px 0px 20px;
-  float: right;
-} 
-
-.texte h1 {
-  margin-bottom: 30px;
-}
 /********* PAGE RÉALISATION ************/
-.lien-tp {
-  color: #ff2e88;
-}
-
 .galerie {
   display: flex;
   flex-wrap: wrap;
@@ -148,6 +145,10 @@ h3{
   color: #a9afc4;
 }
 
+.lien-tp {
+  color: #ff2e88;
+}
+
 .tuto {
   width: 100%;
   max-width: 800px;
@@ -159,16 +160,18 @@ h3{
 
 
 /********* PAGE CV ************/
-table, table th, table td {
-  border-bottom: 1px solid #a9afc4;
-  border-collapse: collapse;
-  padding: 8px;
+.blocs {
+  margin-top: 75px;
 }
 
-thead th{
-  border-bottom: 1px solid #ff2e88;
-  color: #ff2e88;
+.bloc {
+  margin-bottom: 20px;
 }
+
+.bloc p, .bloc h3{
+  margin:0;
+}
+
 .date {
   font-size: 12px;
   color: #ff2e88;
@@ -179,22 +182,31 @@ thead th{
   font-size: 14px;
   color:#a9afc4;
 }
- 
-.bloc {
-  margin-bottom: 20px;
+
+table, table th, table td {
+  border-bottom: 1px solid #a9afc4;
+  border-collapse: collapse;
+  padding: 8px;
 }
 
-.blocs {
-  margin-top: 75px;
-}
-
-.bloc p, .bloc h3{
-  margin:0;
+thead th{
+  border-bottom: 1px solid #ff2e88;
+  color: #ff2e88;
 }
 
 
 
 /********* PAGE Contact ************/
+fieldset {
+  border: none;
+  padding: 0;
+
+}
+
+fieldset div {
+  margin-bottom: 20px;
+}
+
 input,
 select,
 textarea {
@@ -207,17 +219,12 @@ textarea {
   box-sizing: border-box;
 }
 
-fieldset {
-  border: none;
-  padding: 0;
-  
-}
 ::placeholder, select:invalid {
   color: #a9afc4;
 }
 
-fieldset div { 
-  margin-bottom: 20px; 
+#cgu{
+  width: auto;
 }
 
 button {
@@ -234,13 +241,11 @@ button:hover, button:focus {
   background-color: #d81b6f;
   border-color: #d81b6f;
 }
-#cgu{
-  width: auto;
-}
 
 .info {
   color: #a9afc4;
 }
+
 /********* MEDIA QUERY : ORDI (plus de 768px) ************/
 @media screen and (min-width:768px) {           /* Format paysage et ordi */
   /* Général */
@@ -251,6 +256,13 @@ button:hover, button:focus {
   h1{
     font-size: 40px;
   }
+
+  header{
+    display:flex;
+    justify-content:space-between;
+    align-items: center;
+  }
+
   nav > ul {
     display: flex;
     gap: 16px;
@@ -262,18 +274,16 @@ button:hover, button:focus {
     margin: 40px auto;
   }
 
-  header{
-    display:flex;
-    justify-content:space-between;
-    align-items: center;
-  }
-
   /* PAGE Accueil */
   .titre img{
-  width:250px;
-  margin-top: 50px;
-  margin-right: 150px;
-} 
+    width:250px;
+    margin-top: 50px;
+    margin-right: 150px;
+  }
+
+  .texte h1 {
+    margin-bottom: 50px;
+  }
 
   .list {
     display: flex;
@@ -284,15 +294,11 @@ button:hover, button:focus {
     flex: 1;
   }
 
-  .texte h1 {
-  margin-bottom: 50px;
-  }
-
   /* PAGE realisation */
   .card{
     width: 300px;
   }
 
   /* PAGE CV */
-  
+
 }
